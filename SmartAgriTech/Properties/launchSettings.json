@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SmartAgriTech": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "SMARTAGRITECH_ADMIN_CODE": "GreenhouseDemo42"
+      }
+    }
+  }
+}

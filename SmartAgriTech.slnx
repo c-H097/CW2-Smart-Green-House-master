@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="SmartAgriTech.Tests.cs/SmartAgriTech.Tests.csproj" Id="66046af3-930f-4883-ab60-244045a749bf" />
+  <Folder Name="/Solution Items/" />
+  <Project Path="GreenHouseController.Tests/GreenHouseController.Tests.csproj" Id="ce7c46ca-5503-46f2-8515-a42f311e5642" />
+  <Project Path="Actuator.Test/Actuator.Test.csproj" />
+  <Project Path="SmartAgriTech.Tests/SmartAgriTech.Tests.csproj" Id="80be1a28-2c72-4383-82b5-e337348d85ab" />
+  <Project Path="SmartAgriTech/SmartAgriTech.csproj" />
+</Solution>
